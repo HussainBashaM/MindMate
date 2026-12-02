@@ -46,7 +46,7 @@ function appendMessage(msg, { animate = true } = {}) {
 
   const row = document.createElement("div");
   row.className = `msg-row ${msg.role}`;
-  const avatar = msg.role === "user" ? "🧑" : "✨";
+  const avatar = msg.role === "user" ? "👤" : "🤖";
 
   row.innerHTML = `
     <div class="msg-avatar">${avatar}</div>
@@ -93,7 +93,7 @@ function showTypingIndicator() {
   row.className = "msg-row assistant";
   row.id = "typing-row";
   row.innerHTML = `
-    <div class="msg-avatar">✨</div>
+    <div class="msg-avatar">🤖</div>
     <div class="msg-bubble-wrap">
       <div class="msg-bubble">
         <div class="typing-indicator"><span></span><span></span><span></span></div>
@@ -151,7 +151,7 @@ function showEmptyState() {
   const inner = document.getElementById("messages-inner");
   inner.innerHTML = `
     <div class="empty-state" id="empty-state">
-      <div class="logo-mark">✨</div>
+      <div class="logo-mark">🤖</div>
       <h2>How can I help you today?</h2>
       <p>Ask me anything, or try one of these:</p>
       <div class="suggestion-grid">
